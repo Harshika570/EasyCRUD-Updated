@@ -26,9 +26,6 @@ spec:
           image: harshikapulliwar/easycrud-frontend:1.0
           imagePullPolicy: Always
           securityContext:
-            runAsNonRoot: true
-            runAsUser: 1000
-            runAsGroup: 1000
             allowPrivilegeEscalation: false
           ports:
             - name: http
