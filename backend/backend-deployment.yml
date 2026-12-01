@@ -30,7 +30,7 @@ spec:
               app: backend
       containers:
         - name: backend
-          image: mansi1978/student-registration-backend:1.0.1
+          image: harshikapulliwar/student-registration-backend:1.0.1
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
