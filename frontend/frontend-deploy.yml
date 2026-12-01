@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: harshikapulliwar/easycrud-jenkins:frontend
+          image: harshikapulliwar/easycrud-frontend:1.0
           imagePullPolicy: Always
           securityContext:
             runAsNonRoot: true
