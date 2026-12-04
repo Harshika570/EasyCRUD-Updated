@@ -19,13 +19,6 @@ spec:
       labels:
         app: backend
     spec:
-      topologySpreadConstraints:
-        - maxSkew: 1
-          topologyKey: kubernetes.io/hostname
-          whenUnsatisfiable: ScheduleAnyway
-          labelSelector:
-            matchLabels:
-              app: backend
       containers:
         - name: backend
           image: harshikapulliwar/student-registration-backend:1.0.1
